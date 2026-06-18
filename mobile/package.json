@@ -1,0 +1,15 @@
+{
+  "name": "basicframework-mobile",
+  "version": "0.1.0",
+  "description": "Mobile automation extension for BasicFramework (scaffold)",
+  "scripts": {
+    "test": "wdio run wdio.conf.js"
+  },
+  "devDependencies": {
+    "@wdio/cli": "^8.9.0",
+    "@wdio/local-runner": "^8.9.0",
+    "@wdio/mocha-framework": "^8.9.0",
+    "webdriverio": "^8.9.0",
+    "appium": "^2.0.0"
+  }
+}
